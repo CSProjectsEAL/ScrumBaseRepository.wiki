@@ -1,2 +1,4 @@
  
-Project Maintainer: Alexander Hvidt github@alex855
+Documentation maintainer: 
+
+github@alex855 Alexander Hvidt 
