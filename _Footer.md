@@ -1,1 +1,1 @@
-Doc maintainer: [github@alex855](https://github.com/alex855k) - Alexander Hvidt <img src="https://octodex.github.com/images/stormtroopocat.png" alt="Octo Stormtrooper" align="right" width="5%">
+**Doc maintainer:** [github@alex855](https://github.com/alex855k) _- Alexander Hvidt_ <img src="https://octodex.github.com/images/stormtroopocat.png" alt="Octo Stormtrooper" align="center" width="5%">
