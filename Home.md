@@ -1,6 +1,5 @@
 # Scrum Base Repository wiki!
-
-![Octocat GetToWork](https://octodex.github.com/images/mcefeeline.jpg)
+<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" size="25%" align="right"></img>
 
 Here is some suggestions on how to work using this template repository.
 
