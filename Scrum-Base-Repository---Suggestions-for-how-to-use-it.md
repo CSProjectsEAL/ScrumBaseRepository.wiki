@@ -1,7 +1,7 @@
 Here is some suggestions on how to work using this template repository.
 
 ## Project Workflow
-<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" width="45%" align="right">
+<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" width="25%" align="right">
 
 ### How-to select an appropriate issue template.
 Look at descriptions of issue types and follow instructions on templates. The templates should have standards for how things are written.
