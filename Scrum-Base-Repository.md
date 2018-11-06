@@ -1,2 +1,0 @@
-## Scrum Base Repository
-When you want to start an public Github project and you want to manage your scrum workflow for free, without depending on project management tools that you'll eventually need to pay for. Pull requests and issue templates are already setup for you, however to copy in labels follow instructions in the installation section.
