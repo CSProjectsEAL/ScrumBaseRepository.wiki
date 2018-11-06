@@ -1,5 +1,5 @@
 # Scrum Base Repository wiki!
-<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" size="25%" align="right"></img>
+<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" width="25%" align="right"></img>
 
 Here is some suggestions on how to work using this template repository.
 
