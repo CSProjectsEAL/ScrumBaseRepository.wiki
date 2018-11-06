@@ -7,16 +7,16 @@ Here is some suggestions on how to work using this template repository.
 Look at descriptions of issue types and follow instructions on templates. The templates should have standards for how things are written.
 
 **Internal:**
-_Epic_ - Large piece of work that encompasses many issues and should be broken down
-_Story_ - functionality request expressed from the perspective of the use
-_Hotfix_ - Urgent fix that need immediate attention
-_Documentation_ - Task related to the documentation of the project
+* _Epic_ - Large piece of work that encompasses many issues and should be broken down
+* _Story_ - functionality request expressed from the perspective of the use
+* _Hotfix_ - Urgent fix that need immediate attention
+* _Documentation_ - Task related to the documentation of the project
 
 #### External and internal:
-_Feature request_ - Submit a proposal/request for a new feature
-_Question_ - Ask a question
-_Bug_ - Submit a bug report to help us improve
-	
+* _Feature request_ - Submit a proposal/request for a new feature
+* _Question_ - Ask a question
+* _Bug_ - Submit a bug report to help us improve
+
 ## How-to sprint planning:
 Figure out how much time you have and what issues you can fit in the time frame of you project. 
 Make sure that user stories are groomed and ready to be processed.
@@ -24,8 +24,9 @@ Make sure that user stories are groomed and ready to be processed.
 ## How-to groom user stories:
 Should happen before stories are committed to a sprint.
 The activities that happens on this meeting is:
-Estimate the time it takes to finish the issues using e.g. Poker planning game
-https://www.planitpoker.com/board/#/rooms
+Discuss how to go about solving the problems in the issues and access if it's too large and need to broken down further.
+Estimate the time it takes to finish the issues using e.g. Poker planning game [Poker planning tool](https://www.planitpoker.com/board/#/rooms)
+
 
 ## How-to retrospectives:
 Do activities, scheduled by facilitator.  Look to this site for inspiration or google other resources. -> https://luis-goncalves.com/agile-retrospectives-ideas-exercises/
