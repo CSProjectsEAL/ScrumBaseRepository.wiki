@@ -1,7 +1,7 @@
 Here is some suggestions on how to work using this template repository.
 
 ## Project Workflow
-<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" width="45%" align="right"></img>
+<img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" width="45%" align="right">
 
 ### How-to select an appropriate issue template.
 Look at descriptions of issue types and follow instructions on templates. The templates should have standards for how things are written.
@@ -45,7 +45,7 @@ Reference issue that is being handled. Change will be committed once review, has
 Generally agree upon a writing style within your team. And make sure to commit and push often, you can always amend your commit descriptions 
 
 Here some general guidelines for writing commits adapted from gits documentation. And directly taken from:
- [Source](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53) 
+[Source](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53) 
 
 ### A properly formed git commit subject line should always be able to complete the following sentence
 If applied, this commit will *\<your subject line here\>*
