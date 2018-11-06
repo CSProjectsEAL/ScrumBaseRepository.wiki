@@ -1,4 +1,4 @@
-Here is some suggestions on how to work using this template repository.
+#Suggestions on how to use the scrum base repository
 
 ## Project Workflow
 <img src="https://octodex.github.com/images/mcefeeline.jpg" alt="GetToWork" width="25%" align="right">
